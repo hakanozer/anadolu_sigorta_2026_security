@@ -1,5 +1,6 @@
 package com.works.controller;
 
+import com.works.dto.CustomerLoginRequestDto;
 import com.works.dto.CustomerRegisterRequestDto;
 import com.works.entity.Customer;
 import com.works.service.CustomerService;
@@ -20,6 +21,12 @@ public class CustomerController {
     @PostMapping("register")
     public Customer register(@Valid @RequestBody CustomerRegisterRequestDto customerRegisterRequestDto) {
         return customerService.register(customerRegisterRequestDto);
+    }
+
+    // sql injection test login
+    @PostMapping("login")
+    public boolean login(@RequestBody CustomerLoginRequestDto customerLoginRequestDto) {
+        return customerService.login(customerLoginRequestDto);
     }
 
 

@@ -1,0 +1,1778 @@
+================================================================
+                Date      : 2026-06-18 14:01:52.644
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780512640, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:52.777
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780512777, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:52.857
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780512857, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:52.931
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780512931, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.018
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513018, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.106
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513106, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.186
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513185, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.265
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513265, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.343
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513343, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.422
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513422, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.501
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513501, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.581
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513581, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.663
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513663, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.743
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513743, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.820
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513819, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.898
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513898, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:53.977
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780513977, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.057
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514057, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.137
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514137, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.216
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514216, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.296
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514296, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.376
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514376, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.455
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514455, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.535
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514535, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.614
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514614, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.693
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514693, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.771
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514771, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.849
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514849, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:54.926
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780514926, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.005
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515005, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.084
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515084, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.163
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515163, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.242
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515242, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.323
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515323, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.401
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515401, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.479
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515479, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.560
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515560, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.654
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515653, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.733
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515733, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.813
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515813, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.892
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515892, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:55.973
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780515973, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.055
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516055, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.140
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516140, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.229
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516229, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.316
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516316, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.396
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516396, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.477
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516477, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.556
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516556, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.635
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516635, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.716
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516716, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.795
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516795, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.874
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516874, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:56.951
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780516951, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.032
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517032, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.111
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517111, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.190
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517190, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.269
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517269, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.348
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517348, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.429
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517429, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.508
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517508, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.587
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517587, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.666
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517666, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.749
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517749, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.830
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517830, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.910
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517910, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:57.990
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780517989, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.070
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518070, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.150
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518150, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.230
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518230, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.309
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518309, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.390
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518390, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.470
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518470, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.550
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518550, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.629
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518629, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.708
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518708, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.789
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518789, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.868
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518867, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:58.945
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780518945, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.024
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519024, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.104
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519104, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.183
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519183, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.260
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519260, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.337
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519337, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.416
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519416, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.495
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519495, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.575
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519575, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.654
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519653, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.731
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519731, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.809
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519809, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.889
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519889, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:01:59.968
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780519968, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.049
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520049, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.129
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520129, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.208
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520208, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.287
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520287, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.367
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520367, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.445
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520445, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.526
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520526, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:02:00.609
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781780520609, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F79C4209CA7F65FF7A25A3E17B34F1B3
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.175
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782217170, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.293
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782217293, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.374
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782217374, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.452
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782217452, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.542
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782217542, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.636
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.714
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.789
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.868
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:17.945
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.025
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.106
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.185
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.262
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.339
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.416
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.495
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.571
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.646
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.725
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.802
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.883
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:18.958
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.037
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.115
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.195
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.273
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.350
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.431
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.509
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.587
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.666
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.743
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.820
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.897
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:19.975
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.052
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.145
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.228
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.303
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.379
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.459
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.535
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.614
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.695
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.772
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.849
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:20.929
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.007
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.087
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.165
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.242
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.318
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.396
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.474
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.555
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.631
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.708
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.786
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.864
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:21.942
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.023
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.102
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.181
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.262
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.339
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.416
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.494
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.572
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.649
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.729
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.809
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.886
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:22.963
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.040
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.119
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.197
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.274
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.351
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.428
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.506
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.587
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.666
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.744
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.825
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.902
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:23.978
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.056
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.135
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.211
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.287
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.364
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.444
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.523
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.601
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.677
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.753
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.834
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.912
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:30:24.988
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:31:03.841
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:31:39.352
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782299352, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:31:47.602
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782307602, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:31:48.350
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782308350, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:31:49.091
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782309091, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:31:49.852
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782309852, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:31:50.722
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:01.023
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:01.846
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:17.317
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782337317, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:32:18.796
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782338796, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:32:19.429
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782339429, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:32:20.196
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782340196, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:32:20.838
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782340838, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:32:21.506
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /note/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:22.437
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /note/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:22.846
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /note/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:26.718
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:27.400
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:32:29.342
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /note/list
+                
+================================================================
+                Date      : 2026-06-18 14:33:21.440
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782401440, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:33:25.982
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782405982, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:33:28.590
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782408590, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:33:29.274
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782409274, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:33:30.798
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /note/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781782410798, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 14:33:31.522
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /note/list
+                
+================================================================
+                Date      : 2026-06-18 14:33:35.842
+                Level     : WARN 
+                Thread    : [http-nio-8090-exec-10]
+                Logger    : com.works.config.FilterConfig
+                Message   : Rate limit exceeded for URL: /product/list
+                
+================================================================
+                Date      : 2026-06-18 14:53:35.065
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /product/list, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781783615065, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 085EAA354C39D33AFFED3F0830D842F4
+                
+================================================================
+                Date      : 2026-06-18 16:07:05.301
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788025295, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: C04F8F732102389A787BD0409859AAC5
+                
+================================================================
+                Date      : 2026-06-18 16:07:42.780
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788062780, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: C04F8F732102389A787BD0409859AAC5
+                
+================================================================
+                Date      : 2026-06-18 16:09:49.021
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788189015, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 941F4805FA4F6D627C72D00058A11545
+                
+================================================================
+                Date      : 2026-06-18 16:09:59.768
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788199768, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 941F4805FA4F6D627C72D00058A11545
+                
+================================================================
+                Date      : 2026-06-18 16:10:04.205
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788204205, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 941F4805FA4F6D627C72D00058A11545
+                
+================================================================
+                Date      : 2026-06-18 16:11:12.899
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788272899, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 941F4805FA4F6D627C72D00058A11545
+                
+================================================================
+                Date      : 2026-06-18 16:12:15.503
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788335497, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:12:20.933
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788340933, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:12:55.336
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788375335, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:12:58.802
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788378802, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:13:46.027
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788426027, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:13:57.304
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-7]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788437304, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:14:06.671
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-8]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788446671, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 75AB889D1F14FC77E7B7B79626F3A661
+                
+================================================================
+                Date      : 2026-06-18 16:17:06.979
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788626973, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:17:38.916
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788658916, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:17:50.373
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788670373, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:17:55.591
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788675591, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:17:59.942
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-6]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788679942, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:21:20.467
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-9]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788880467, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: FD4D99389182689F658D37AE355C0979
+                
+================================================================
+                Date      : 2026-06-18 16:23:09.587
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-2]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781788989580, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F19FE53B02E23225FE8A5CA00DD8C9F6
+                
+================================================================
+                Date      : 2026-06-18 16:23:22.364
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789002364, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: F19FE53B02E23225FE8A5CA00DD8C9F6
+                
+================================================================
+                Date      : 2026-06-18 16:24:28.999
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789068993, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 3D46986D0098D069BB48727A117BFCED
+                
+================================================================
+                Date      : 2026-06-18 16:24:43.156
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-3]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789083156, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 3D46986D0098D069BB48727A117BFCED
+                
+================================================================
+                Date      : 2026-06-18 16:25:03.284
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-4]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789103284, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 3D46986D0098D069BB48727A117BFCED
+                
+================================================================
+                Date      : 2026-06-18 16:25:09.287
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-5]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789109287, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 3D46986D0098D069BB48727A117BFCED
+                
+================================================================
+                Date      : 2026-06-18 16:26:04.362
+                Level     : INFO 
+                Thread    : [http-nio-8090-exec-1]
+                Logger    : com.works.config.FilterConfig
+                Message   : URL: /customer/login, Username: zehra@mail.com, Roles: ROLE_note ROLE_product FACTOR_PASSWORD , Time: 1781789164355, Agent: PostmanRuntime/7.54.0, IP: 0:0:0:0:0:0:0:1, SessionId: 634888980F40771EAD8D5CB70279DBCE
+                
