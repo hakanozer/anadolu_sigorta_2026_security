@@ -2,6 +2,7 @@ package com.works.controller;
 
 import com.works.entity.Product;
 import com.works.service.ProductService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
@@ -15,7 +16,7 @@ public class ProductController {
     private final ProductService productService;
 
     @PostMapping("save")
-    public Product save(@RequestBody Product product) {
+    public Product save(@Valid @RequestBody Product product) {
         return productService.save(product);
     }
 

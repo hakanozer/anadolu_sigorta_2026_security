@@ -1,5 +1,6 @@
 package com.works.entity;
 
+import com.works.customValid.CityValid;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -15,5 +16,7 @@ public class Product {
 
     private String title;
     private BigDecimal price;
+    @CityValid
+    private String city;
 
 }
